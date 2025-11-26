@@ -29,7 +29,7 @@ Automated Instagram profile scraper using FireRPA (Lamda). Extracts profile info
 2. **Clone this repository**
 
    ```bash
-   git clone https://github.com/YOUR_USERNAME/instagram-scraper.git
+   git clone https://github.com/dan098/instagram-scraper.git
    cd instagram-scraper
    ```
 
