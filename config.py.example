@@ -1,0 +1,26 @@
+# Configuration file for Instagram Scraper
+
+# Device Configuration
+DEVICE_IP = "192.168.1.100"  # Change to your device IP
+DEVICE_PORT = 65000
+
+# Output Configuration
+OUTPUT_DIR = "./output"  # Directory for screenshots and CSV files
+SCREENSHOT_QUALITY = 85  # JPEG quality (1-100)
+
+# Scraping Configuration
+MAX_SCROLL = 25  # Maximum number of scrolls per keyword
+SCROLL_DELAY = 1.5  # Delay between scrolls (seconds)
+PROFILE_COOLDOWN = 0.5  # Delay between processing profiles (seconds)
+KEYWORD_PAUSE = 5  # Pause between different keywords (seconds)
+
+# Navigation Configuration
+PROFILE_LOAD_TIMEOUT = 1  # Initial wait after clicking profile (seconds)
+PROFILE_VERIFY_ATTEMPTS = 3  # Number of verification attempts
+PROFILE_VERIFY_DELAY = 0.5  # Delay between verification attempts (seconds)
+BACK_BUTTON_TIMEOUT = 1  # Wait after pressing back button (seconds)
+
+# Stop Conditions
+SCROLL_CHECK_START = 10  # Start checking for new profiles after this scroll
+NO_NEW_PROFILES_THRESHOLD = 3  # Stop after N consecutive scrolls without new profiles
+NO_NEW_WAIT_TIME = 3  # Wait time to check for loading profiles (seconds)
